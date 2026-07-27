@@ -1,0 +1,33 @@
+# Environment
+.env
+.env.*.local
+
+# Backend (Laravel)
+/backend/vendor
+/backend/node_modules
+/backend/.phpunit.cache
+/backend/storage/*.key
+/backend/storage/framework/cache/data/*
+/backend/storage/framework/sessions/*
+/backend/storage/framework/testing/*
+/backend/storage/framework/views/*
+/backend/storage/logs/*
+/backend/bootstrap/cache/*.php
+!/backend/storage/framework/cache/data/.gitkeep
+!/backend/storage/framework/sessions/.gitkeep
+!/backend/storage/framework/testing/.gitkeep
+!/backend/storage/framework/views/.gitkeep
+!/backend/storage/logs/.gitkeep
+!/backend/bootstrap/cache/.gitkeep
+
+# Frontend (Next.js)
+/frontend/node_modules
+/frontend/.next
+/frontend/out
+/frontend/build
+
+# General
+.DS_Store
+*.log
+.idea
+.vscode
